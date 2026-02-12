@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <!--
+        =======================================================================
+                            EXTENT REPORTS XML CONFIGURATION
+        =======================================================================
+        Description: XML configuration for Extent Spark Reporter
+        Version: 1.0
+        Last Updated: 2026
+        =======================================================================
+        -->
+
+        <!-- Report Theme: STANDARD or DARK -->
+        <theme>DARK</theme>
+
+        <!-- Document Encoding -->
+        <encoding>UTF-8</encoding>
+
+        <!-- Protocol for assets: HTTP or HTTPS -->
+        <protocol>HTTPS</protocol>
+
+        <!-- Document Title (shown in browser tab) -->
+        <documentTitle>Toucan Automation Report</documentTitle>
+
+        <!-- Report Name (shown in report header) -->
+        <reportName>
+            <![CDATA[
+                <img src="logo.png" alt="Toucan Logo" style="height:40px;"/>
+                Toucan Automation Test Report
+            ]]>
+        </reportName>
+
+        <!-- Report Headline -->
+        <reportHeadline>Automation Execution Summary</reportHeadline>
+
+        <!-- Custom CSS Styles -->
+        <css>
+            <![CDATA[
+                /* Custom CSS for report styling */
+                .nav-logo > a {
+                    font-size: 18px !important;
+                    font-weight: bold;
+                }
+
+                .dashboard-view .card {
+                    border-radius: 10px;
+                }
+
+                .test-content .test-steps {
+                    border-radius: 5px;
+                }
+
+                /* Status colors customization */
+                .status-pass {
+                    color: #00c853 !important;
+                }
+
+                .status-fail {
+                    color: #ff1744 !important;
+                }
+
+                .status-skip {
+                    color: #ff9100 !important;
+                }
+
+                /* Card shadow effect */
+                .card {
+                    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                }
+
+                /* Table styling */
+                table.table {
+                    border-radius: 5px;
+                    overflow: hidden;
+                }
+
+                /* Screenshot styling */
+                .screenshot img {
+                    border-radius: 5px;
+                    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+                }
+            ]]>
+        </css>
+
+        <!-- Custom JavaScript -->
+        <scripts>
+            <![CDATA[
+                // Custom JavaScript for report functionality
+                document.addEventListener('DOMContentLoaded', function() {
+                    console.log('Toucan Automation Report Loaded');
+
+                    // Auto-expand failed tests (optional)
+                    // document.querySelectorAll('.test-status-fail').forEach(function(el) {
+                    //     el.click();
+                    // });
+                });
+            ]]>
+        </scripts>
+
+        <!-- Timestamp Format -->
+        <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+
+        <!-- Offline Mode: true = include all resources inline -->
+        <offlineMode>true</offlineMode>
+
+    </configuration>
+</extentreports>
