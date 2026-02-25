@@ -6,6 +6,8 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
+import utilities.ConfigReader;
+
 import java.time.Duration;
 
 public class LoginPage {
@@ -56,4 +58,6 @@ public class LoginPage {
         wait.until(ExpectedConditions.elementToBeClickable(btn_Login));
         btn_Login.click();
     }
+
+
 }

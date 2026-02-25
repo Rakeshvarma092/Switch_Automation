@@ -12,7 +12,7 @@ import org.slf4j.LoggerFactory;
 @CucumberOptions(
         features = {"src/test/resources/features"},
         glue = {"stepDefinitions"},
-        tags = "@Branch100",
+        tags = "@Branch10",
         plugin = {
                 "pretty",
                 "com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:",

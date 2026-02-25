@@ -8,6 +8,7 @@ import io.cucumber.java.en.When;
 import org.apache.poi.openxml4j.exceptions.InvalidFormatException;
 import org.testng.Assert;
 import pageComponents.CorePage;
+import pageComponents.LoginPage;
 
 import javax.xml.crypto.Data;
 import java.io.IOException;
@@ -110,7 +111,7 @@ public class CommonUIStepDefinitions extends CorePage {
     }
 
     @Then("user should see the header name displayed on the dashboard")
-    public void userShouldSeeTheHeaderNameDisplayedOnTheDashboard() {
+    public void userShouldSeeTheHeaderNameDisplayedOnTheDashboards() {
         homePage.isHeaderNameDisplayed();
     }
 
@@ -140,4 +141,5 @@ public class CommonUIStepDefinitions extends CorePage {
     public void userClickNextButtonInDestinationTab() {
         switchDestinationPage.clickNextButton();
     }
+
 }
